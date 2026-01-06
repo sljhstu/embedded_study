@@ -1,0 +1,4 @@
+# PTZ configuration saved by ptz_saver
+ptz_enable=0
+max_pan=60
+max_tilt=120
